@@ -1,0 +1,333 @@
+arrocha|Rogerio Vilela
+arrocha|Vitor Ferraz(0novas)
+arrocha|Jonas Esticado(0novas)
+arrocha|Desejo de Menina(0novas)
+axe|E O Tchan!->É O Tchan
+axe|Cheiro de amor(0novas)
+axe|E o Tchan!->É O Tchan
+axe|ExplosaoTchakabum
+bolero|Agnaldo Timoteo(0novas)
+bolero|Fernando Mendes(0novas)
+bolero|Claudio Fontana(0novas)
+bolero|Anisio Silva(0novas)
+bolero|Cauby Peixoto(0novas)
+bolero|Marcio Greyck->Márcio Greyck
+bolero|Nubia Lafayette->Núbia Lafayette
+bolero|Orlando Dias(0novas)
+bolero|Paulo Sergio(0novas)
+bolero|Rosana Toledo(0novas)
+brega|Agnaldo Timoteo(0novas)
+brega|Fernando Mendes(0novas)
+brega|Nubia Lafayette->Núbia Lafayette
+brega|Paulo Sergio(0novas)
+brega|Xeiro Verdinho
+country|Shaboozey(0novas)
+country|Billy Ray Cyrus(0novas)
+country|Lady A(0novas)
+country|John Denver(0novas)
+country|Shania Twain(0novas)
+country|Florida Georgia Line(0novas)
+country|Chris Stapleton(0novas)
+country|Garth Brooks(0novas)
+country|Kenny Rogers(0novas)
+country|Zach Bryan(0novas)
+disco-br|Bebeto(0novas)
+disco-br|Carlos Dafe(0novas)
+disco-br|Cassiano(0novas)
+disco-br|Lady Zu(0novas)
+disco-br|Gerson King Combo(0novas)
+disco-br|Hyldon(0novas)
+disco-br|Banda Black Rio(0novas)
+disco-br|Marcos Valle(0novas)
+disco-br|Tony Bizarro(0novas)
+disco-br|Emilio Santiago->Emílio Santiago
+eletronica|Gabriel Elias Double MZK
+eletronica|Malifoo Magi->MagiCool El noticiero de los niños
+eletronica|PWLSE(0novas)
+eletronica|Creek(0novas)
+eletronica|Ownboss SPECT3R
+eletronica|Don't Be Shy Tiesto Karol G
+eletronica|DJ Bobo(0novas)
+eletronica|VYOLO DJ Paiva Cris Fagundes
+eletronica|Beto Silva(0novas)
+eletronica|Alok Bruno Martini Zeeba->Alok, Bruno Martini feat. Zeeba
+eletronica|It's All About Rooftime
+eletronica|Dubdogz Reezer
+eletronica|JØRD SPECT3R->JØRD, SPECT3R
+eletronica|Meduza Becky Hill Goodboys
+eletronica|Bebe Rexha Tove Lo Kylie Minogue
+eletronica|PASSO BEM SOLTO – Slowed ATLXS
+eletronica|Gabi Saraceni(0novas)
+eletronica|Grupo TalaGaco
+eletronica|Bruno Martini Clara Valverde
+eletronica|Banda Musical San Francisco
+flashback|Tears For Fears(0novas)
+flashback|It's My Life Dr. Alban->Gad Elmaleh
+flashback|Ryan Paris(0novas)
+flashback|Boney M(0novas)
+flashback|Fancy(0novas)
+flashback|Grant Miller(0novas)
+flashback|2 Brothers On The 4th Floor(0novas)
+flashback|Fun Factory(0novas)
+flashback|Kool and The Gang->Kool & The Gang
+flashback|C and C Music Factory(0novas)
+flashback|Gibson Brothers(0novas)
+flashback|Falco(0novas)
+flashback|Los Del Rio(0novas)
+flashback|Thelma Houston(0novas)
+flashback|La Cubanita(0novas)
+flashback|Depeche Mode(0novas)
+flashback|DJ BoBo(0novas)
+flashback|ABBA(0novas)
+flashback|Kool and the Gang->Kool & The Gang
+flashback|I Will Survive->Demi Lovato
+flashback|Gypsy Woman (She's Homeless) Crystal Waters
+flashback|Hide U Kosheen
+flashback|I'm Too Sexy Right Said Fred
+flashback|It's Raining Men The Weather Girls
+flashback|Lady (Hear Me Tonight) Modjo
+flashback|Let's Go Dancing Anti Funky
+flashback|Funkytown->Funky Town
+flashback|Snap!(0novas)
+flashback|Never Gonna Give You Up Rick Astley
+flashback|DJ Bobo(0novas)
+flashback|Somebody's Watching Me Rockwell
+flashback|U Can't Touch This MC Hammer
+flashback|What's Up Dj Miko
+forro|Jackson do Pandeiro(0novas)
+forro|Geraldo Azevedo(0novas)
+forro|Sivuca(0novas)
+forro|Marines->Marinês
+freestyle|Lisette Melendez(0novas)
+freestyle|Alisha->Alicia Keys
+freestyle|Nocera(0novas)
+freestyle|Judy Torres(0novas)
+freestyle|Stacey Q(0novas)
+freestyle|Sincerely Yours(0novas)
+freestyle|Taylor Dayne(0novas)
+freestyle|Noel(0novas)
+freestyle|TKA(0novas)
+freestyle|Expose->Exposé
+freestyle|Soave(0novas)
+freestyle|Nice and Wild->Nice & Wild
+freestyle|Natural Selection(0novas)
+freestyle|Company B(0novas)
+freestyle|Corina(0novas)
+freestyle|Nayobe->Stevie B
+freestyle|Hanson and Davis(0novas)
+freestyle|Lil Suzy(0novas)
+freestyle|Nolan Thomas(0novas)
+funk-antigo|MC Leozinho(0novas)
+funk-antigo|Mc Colibri(0novas)
+funk-antigo|MC Bola de Fogo->Furacão 2000
+funk-antigo|Malha->Malla 100 Alça
+funk-antigo|MC Bob Rum->Claudinho & Buchecha
+funk-antigo|MC Beth(0novas)
+funk-antigo|Mc Biju(0novas)
+funk-antigo|MC Sapao(0novas)
+funk-antigo|MC Beyonce(0novas)
+funk-antigo|MC Anjo(0novas)
+funk-antigo|Mc Batata->DJ Marlboro
+funk-antigo|Deise Tigrona
+funk-antigo|Jonathan Costa
+funk-antigo|Guilherme Jardim(0novas)
+funk-antigo|Vanessinha Pikachu
+funk-antigo|Popozuda Rock'n'RollDe Falla
+funk-antigo|Quer boleteMC Colibri
+funk-antigo|MC Biju(0novas)
+funk-antigo|Agora Eu Sou SolteiraValesca Popozuda
+funk-antigo|Mc Biruleibe
+funk|Mc Poze do Rodo(0novas)
+funk|Carol Biazin Felipe Amorim
+funk|Mc Meno K(0novas)
+funk|MC Jacare MC Lele JP MC Negao Original
+funk|MC Jacare MC Lele JP Mc Negao Original DJ Japa NK
+funk|Mc Gabzin Maori Dj Sv
+funk|MC MENOR HR MC MENOR SG DJ Escobar
+funk|Mc Meno K Mc Rodrigo Do CN Dj Caio Vieira
+funk|Nilo Mc Paiva ZS DJ Di Marques FamousKyo
+funk|GOLADA NO JACK – TOPO SESSIONS VOL. 4 Dj Topo Mc Rodrigo Do CN
+funk|Pedro Sampaio MC Meno K Melody
+funk|Anitta Pedro Sampaio Dennis DJ
+funk|Maolee Vulgo FK Felipe Ret
+funk|Dj Matt Reid
+funk|Alef Donk J. Eskine
+funk|Dj Gm Dj WN Love Funk MC Daniel MC Paulin da Capital MC Ryan SP MC Piedro
+funk|Luisa Sonza Davi Kneip MC Frog
+funk|DJ KN DE VILA VELHA Mc 2G Do SF MC Jacare Mc Marcelo da Cj TDK Rec
+funk|Dad Boladinha
+funk|MC Brinquedo MC Tuto MC Laranjinha MC Cebezinho Dj Oreia
+funk|Tilia Mc Rodrigo Do CN MC GW DJ Zigao
+funknejo|US agroboy Gleydson Rodrigues Jirayauai
+funknejo|Luan Pereira MC Ryan SP AgroPlay MC PH
+funknejo|CountryBeat Felix
+gospel|Keila Junia->Keilla Junia
+gospel|Estamos de Pe – Ao Vivo Marcus Salles
+infantil|Eliana(0novas)
+infantil|Angelica(0novas)
+infantil|Cocorico(0novas)
+infantil|Carrossel(0novas)
+internacional|Aretha Franklin(0novas)
+internacional|Everybody's Changing Keane
+internacional|AUDREY NUNA KPop Demon Hunters Cast EJAE HUNTR/X REI AMI
+internacional|Wonderwall – Remastered Oasis
+italiana|Raffaella Carra(0novas)
+italiana|Zucchero(0novas)
+italiana|Mina(0novas)
+italiana|Toto Cutugno(0novas)
+italiana|Gianni Morandi(0novas)
+italiana|Nek(0novas)
+italiana|Umberto Tozzi(0novas)
+jovem-guarda|Trio Esperanca(0novas)
+jovem-guarda|Ronnie Von(0novas)
+jovem-guarda|Os Vips(0novas)
+jovem-guarda|Golden Boys(0novas)
+jovem-guarda|The Fevers(0novas)
+jovem-guarda|Martinha->Roberto Carlos
+jovem-guarda|Eduardo Araujo(0novas)
+jovem-guarda|Jerry Adriani(0novas)
+jovem-guarda|Os Incriveis(0novas)
+jovem-guarda|Rosemary->Roberto Carlos
+jovem-guarda|Vanusa(0novas)
+lambada|Beto Barbosa(0novas)
+lambada|Marcia Ferreira->Márcia Ferreira
+lambada|Kaoma(0novas)
+lambada|Iris->The Goo Goo Dolls
+lambada|Latino(0novas)
+lambada|Marajo->Marajó
+mpb|Paulo Vanzolini(0novas)
+mpb|Raul Seixas(0novas)
+mpb|Tom Jobim->Antônio Carlos Jobim
+oldies|The Monkees(0novas)
+oldies|Otis Redding(0novas)
+oldies|Wilson Pickett(0novas)
+oldies|Sam Cooke(0novas)
+oldies|Louis Armstrong(0novas)
+oldies|Engelbert Humperdinck(0novas)
+oldies|Andy Williams(0novas)
+oldies|Etta James(0novas)
+oldies|Bill Withers(0novas)
+oldies|Fats Domino(0novas)
+oldies|Jerry Lee Lewis(0novas)
+oldies|Little Richard(0novas)
+oldies|Tony Bennett(0novas)
+oldies|Chubby Checker(0novas)
+oldies|Bread(0novas)
+oldies|The Supremes(0novas)
+oldies|Buddy Holly(0novas)
+oldies|Smokey Robinson(0novas)
+oldies|Neil Sedaka(0novas)
+oldies|Bobby Vinton(0novas)
+oldies|Bill Haley(0novas)
+oldies|The Hollies(0novas)
+oldies|Barry Manilow(0novas)
+oldies|The Drifters(0novas)
+oldies|Percy Sledge(0novas)
+oldies|Ben E. King(0novas)
+oldies|Al Green(0novas)
+oldies|Dionne Warwick(0novas)
+oldies|Dusty Springfield(0novas)
+oldies|Dion and the Belmonts(0novas)
+oldies|The Four Tops->Four Tops
+pagode-antigo|Negritude jR(0novas)
+pagode-antigo|Negritude Jr(0novas)
+pagode-antigo|Refla(0novas)
+pagode-antigo|Grupo da Melhor Qualidade(0novas)
+pagode-antigo|Art Popular(0novas)
+pagode-antigo|SNS(0novas)
+pagode-antigo|So pra Contrariar->Só Pra Contrariar
+pagode|Instinto – Ao Vivo Gamadinho
+pagode|Pendencias – Ao Vivo Grupo Kamisa 10
+piseiro|Nattan Wesley Safadao Ze Vaqueiro
+piseiro|BIN Felipe Amorim Malibu Studios Vitao
+piseiro|Mari Fernandez Marcynho Sensacao
+piseiro|Natanzinho Lima Mari Fernandez Grelo
+pop-br|Kelly Key(0novas)
+pop-br|Di Ferrero(0novas)
+pop-br|Wanessa Camargo(0novas)
+pop-br|Rouge(0novas)
+pop-br|Vitao->Vitão
+pop-br|Luiza Sonza->Luísa Sonza
+pop-br|Melim(0novas)
+rap|Matue Rael Dada Yute
+rap|Ludmilla Delacruz Gaab
+rap|Mc Caverinha Kayblack Wall Hein
+rap|L7NNON Ajaxx Igor Galdino HHR
+rap|Kayblack Wall Hein Yokame
+rap|Rincon Sapiencia 808 Luke
+rap|Lagum Emicida->Lagum, Emicida
+rap|Onze:20 Gaab
+rap|Luccas Carlos Bvga Beatz
+rap|Matue MC Ryan SP->Matuê, MC Ryan SP
+rap|L7NNON Veigh Nagalli
+rap|L7NNON Ajaxx HHR
+rap|WIU Teto->WIU MEMO & STGA
+rap|Feyjao Marcelo D2->Feyjão, Marcelo D2
+rap|Ike Lukinhas PK->ike, Lukinhas, PK
+rap|Xama DJ Gustah
+rap|L7NNON Skinny Beats Thurts
+rap|Xama Vulgo FK Chefin->Xamã, Vulgo FK, Chefin feat. Pedro Lotto, Wey
+rap|DJ Gustah Andressinha
+rap|Budah Delacruz Tibery
+rap|Pezao Gu$t
+rap|L7NNON Skinny Beats LeodoKick
+rap|Igor Galdino Pedro Lotto Vulgo FK
+rap|E A Best Los Brasileros Grego
+rap|Delacruz Lukinhas JOK3R
+rap|Matue Teto WIU->Teto, WIU, Matuê
+reggae|Peter Tosh(0novas)
+reggae|Toots and the Maytals(0novas)
+reggae|Ziggy Marley(0novas)
+reggae|Gregory Isaacs(0novas)
+reggae|Lucky Dube(0novas)
+reggae|Inner Circle(0novas)
+reggae|Alpha Blondy(0novas)
+reggae|Steel Pulse(0novas)
+reggae|SOJA(0novas)
+reggae|Damian Marley(0novas)
+reggae|Jimmy Cliff(0novas)
+rock-br|Engenheiros Do Hawaii(0novas)
+rock-br|RPM(0novas)
+rock-br|Skank(0novas)
+rock-br|Nenhum De Nos(0novas)
+rock-br|Nenhum de Nos(0novas)
+rock-br|Os Paralamas do Sucesso(0novas)
+rock-br|Detonautas Roque Clube(0novas)
+rock-br|Detonautas(0novas)
+rock-int|Boston(0novas)
+rock-int|Nirvana(0novas)
+rock-int|The Cranberries(0novas)
+rock-int|AC DC->AC/DC
+rock-int|U2(0novas)
+rock-int|Survivor(0novas)
+rock-int|The Police(0novas)
+rock-int|Sting(0novas)
+rock-int|Eagles(0novas)
+rock-int|Guns N Roses(0novas)
+romantica|Bryan Adams(0novas)
+romantica|Sandro(0novas)
+romantica|Dyango(0novas)
+romantica|Celine Dion->Céline Dion
+romantica|Lionel Richie(0novas)
+romantica|Whitney Houston(0novas)
+romantica|Richard Marx(0novas)
+romantica|Emmanuel(0novas)
+romantica|Commodores(0novas)
+romantica|Raphael(0novas)
+romantica|Palito Ortega(0novas)
+romantica|Leo Dan(0novas)
+romantica|Jose Luis Perales(0novas)
+samba|Dona Ivone Lara(0novas)
+samba|Nelson Sargento(0novas)
+samba|Jovelina Perola Negra(0novas)
+samba|Clementina de Jesus(0novas)
+samba|Luiz Melodia(0novas)
+samba|Candeia(0novas)
+sertanejo-raiz|Jose Fortuna
+sertanejo-raiz|Elomar Figueira Melo
+tecnobrega|Valesca Popozuda(0novas)
+tecnobrega|Lux Ferreira->Lu Ferreira
+tecnobrega|Mier->Pierce the Veil
+trapnejo|Menor Nico(0novas)
+trapnejo|Gleydson Rodrigues(0novas)
+trapnejo|Pineapple StormTV Xama Ana Castela

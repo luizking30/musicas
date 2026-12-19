@@ -1,0 +1,225 @@
+oldies	Elvis Presley	12
+oldies	Frank Sinatra	10
+oldies	Dean Martin	10
+oldies	Nat King Cole	10
+oldies	Chuck Berry	10
+oldies	Little Richard	8
+oldies	Bill Haley	8
+oldies	Jerry Lee Lewis	8
+oldies	Buddy Holly	8
+oldies	Fats Domino	6
+oldies	The Beach Boys	10
+oldies	The Platters	10
+oldies	The Drifters	8
+oldies	The Temptations	10
+oldies	The Four Tops	8
+oldies	Sam Cooke	8
+oldies	Otis Redding	8
+oldies	Ray Charles	10
+oldies	Etta James	8
+oldies	The Everly Brothers	8
+oldies	Roy Orbison	10
+oldies	Connie Francis	8
+oldies	Paul Anka	10
+oldies	Neil Sedaka	8
+oldies	The Cascades	4
+oldies	Percy Sledge	6
+oldies	Ben E. King	6
+oldies	Engelbert Humperdinck	8
+oldies	Tom Jones	10
+oldies	Neil Diamond	10
+oldies	Barry White	10
+oldies	Al Green	8
+oldies	Bill Withers	8
+oldies	Louis Armstrong	8
+oldies	Tony Bennett	8
+oldies	Andy Williams	8
+oldies	Paul McCartney	10
+oldies	John Lennon	10
+oldies	Billy Joel	10
+oldies	Eric Clapton	10
+oldies	Phil Collins	10
+oldies	Carpenters	10
+oldies	Bread	8
+oldies	The Hollies	8
+oldies	The Mamas and the Papas	6
+oldies	Diana Ross	10
+oldies	Smokey Robinson	8
+oldies	Aretha Franklin	10
+oldies	James Brown	10
+oldies	Wilson Pickett	6
+oldies	The Supremes	8
+oldies	Dionne Warwick	8
+oldies	Dusty Springfield	6
+oldies	Bobby Vinton	6
+oldies	Del Shannon	4
+oldies	Dion and the Belmonts	6
+oldies	Sonny and Cher	6
+oldies	The Monkees	6
+oldies	Barry Manilow	8
+oldies	Stevie Wonder	10
+oldies	Marvin Gaye	10
+oldies	Chubby Checker	6
+jovem-guarda	Roberto Carlos	12
+jovem-guarda	Erasmo Carlos	12
+jovem-guarda	Wanderlea	10
+jovem-guarda	Ronnie Von	8
+jovem-guarda	Golden Boys	8
+jovem-guarda	The Fevers	8
+jovem-guarda	Renato e seus Blue Caps	10
+jovem-guarda	Jerry Adriani	8
+jovem-guarda	Deny e Dino	6
+jovem-guarda	Os Incriveis	8
+jovem-guarda	Eduardo Araujo	6
+jovem-guarda	Martinha	6
+jovem-guarda	Rosemary	6
+jovem-guarda	Vanusa	6
+jovem-guarda	Trio Esperanca	6
+jovem-guarda	Os Vips	6
+jovem-guarda	Silvinho	4
+jovem-guarda	Demetrius	4
+bolero	Altemar Dutra	12
+bolero	Nelson Ned	12
+bolero	Evaldo Braga	10
+bolero	Anisio Silva	8
+bolero	Orlando Dias	6
+bolero	Wando	12
+bolero	Paulo Sergio	8
+bolero	Lindomar Castillo	8
+bolero	Agnaldo Timoteo	8
+bolero	Odair Jose	10
+bolero	Fernando Mendes	8
+bolero	Claudio Fontana	6
+bolero	Marcio Greyck	6
+bolero	Nubia Lafayette	6
+bolero	Rosana Toledo	4
+bolero	Cauby Peixoto	8
+italiana	Eros Ramazzotti	12
+italiana	Laura Pausini	12
+italiana	Andrea Bocelli	10
+italiana	Zucchero	8
+italiana	Albano e Romina Power	8
+italiana	Toto Cutugno	8
+italiana	Ricchi e Poveri	10
+italiana	Umberto Tozzi	8
+italiana	Gianni Morandi	6
+italiana	Adriano Celentano	10
+italiana	Mina	8
+italiana	Raffaella Carra	8
+italiana	Domenico Modugno	4
+italiana	Robertino Loreti	4
+italiana	Nek	8
+disco-br	Tim Maia	12
+disco-br	Sandra de Sa	10
+disco-br	Tony Bizarro	8
+disco-br	Robson Jorge e Lincoln Olivetti	6
+disco-br	Carlos Dafe	8
+disco-br	Lady Zu	8
+disco-br	Fabio Jr.	10
+disco-br	Sidney Magal	10
+disco-br	Marcos Valle	8
+disco-br	Cassiano	8
+disco-br	Hyldon	6
+disco-br	Banda Black Rio	6
+disco-br	Gerson King Combo	6
+disco-br	Emilio Santiago	8
+disco-br	Bebeto	6
+lambada	Kaoma	8
+lambada	Beto Barbosa	8
+lambada	Marcia Ferreira	6
+lambada	Latino	6
+lambada	Fofao e Cia	4
+lambada	Banda Mel	4
+lambada	Marajo	4
+lambada	Iris	4
+arrocha	Simone e Simaria	12
+arrocha	Silvanno Salles	10
+arrocha	Pablo	10
+arrocha	Marcynho Sensacao	10
+arrocha	Desejo de Menina	8
+arrocha	Jonas Esticado	6
+infantil	Galinha Pintadinha	15
+infantil	Mundo Bita	12
+infantil	Bob Zoom	10
+infantil	Palavra Cantada	10
+infantil	Patati Patata	10
+infantil	Cocorico	8
+infantil	Eliana	8
+infantil	Angelica	6
+infantil	Carrossel	6
+infantil	Chiquititas	6
+samba	Cartola	10
+samba	Clementina de Jesus	8
+samba	Dona Ivone Lara	8
+samba	Paulinho da Viola	10
+samba	Arlindo Cruz	10
+samba	Jorge Aragao	10
+samba	Jovelina Perola Negra	6
+samba	Candeia	6
+samba	Nelson Sargento	6
+samba	Monarco	4
+samba	Luiz Melodia	6
+brega	Reginaldo Rossi	12
+brega	Amado Batista	10
+brega	Odair Jose	10
+brega	Lindomar Castillo	8
+brega	Agnaldo Timoteo	8
+brega	Fernando Mendes	8
+brega	Paulo Sergio	8
+brega	Nubia Lafayette	6
+pop-br	Kelly Key	8
+pop-br	Wanessa Camargo	8
+pop-br	Sandy e Junior	10
+pop-br	Rouge	8
+pop-br	Pabllo Vittar	10
+pop-br	Melim	8
+pop-br	Di Ferrero	8
+pop-br	Vitao	8
+trapnejo	US Agroboy	10
+trapnejo	CountryBeat	10
+trapnejo	Gleydson Rodrigues	8
+trapnejo	Jiraya Uai	8
+trapnejo	Brenno Reis e Marco Vila	6
+trapnejo	Menor Nico	6
+tecnobrega	Mier	6
+tecnobrega	Lux Ferreira	4
+tecnobrega	Strobo	4
+tecnobrega	Deize Tigrona	4
+tecnobrega	Valesca Popozuda	6
+reggae	Jimmy Cliff	8
+reggae	Peter Tosh	8
+reggae	Ziggy Marley	6
+reggae	Damian Marley	8
+reggae	Steel Pulse	6
+reggae	Inner Circle	8
+reggae	Alpha Blondy	8
+reggae	Lucky Dube	8
+reggae	Gregory Isaacs	6
+reggae	Toots and the Maytals	6
+reggae	SOJA	8
+reggae	UB40	10
+romantica	Julio Iglesias	12
+romantica	Jose Jose	10
+romantica	Camilo Sesto	10
+romantica	Leo Dan	8
+romantica	Sandro	8
+romantica	Palito Ortega	6
+romantica	Marco Antonio Solis	10
+romantica	Emmanuel	8
+romantica	Jose Luis Perales	8
+romantica	Dyango	6
+romantica	Raphael	6
+forro	Geraldo Azevedo	8
+forro	Sivuca	6
+forro	Jackson do Pandeiro	8
+forro	Marines	6
+forro	Trio Nordestino	8
+forro	Avioes do Forro	10
+forro	Cavaleiros do Forro	6
+forro	Frank Aguiar	8
+forro	Limao com Mel	6
+forro	Mastruz com Leite	8
+internacional	Rolling Stones	10
+internacional	Tina Turner	10
+internacional	Aretha Franklin	8
+eletronica	DJ Bobo	6

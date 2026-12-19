@@ -1,0 +1,13 @@
+# midia (pendrive leva os arquivos, o repo leva o projeto)
+*.mp3
+*.mp4
+*.webm
+*.m4a
+*.opus
+*.part
+*.ytdl
+# sessao do youtube - NUNCA commitar
+cookies.txt
+_cookies_export.json
+# artefato do windows
+nul

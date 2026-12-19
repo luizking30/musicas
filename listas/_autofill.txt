@@ -1,0 +1,1278 @@
+country	Luke Combs	1
+country	Johnny Cash	1
+freestyle	Sweet Sensation	1
+funk-antigo	Bonde do Tigrao	1
+funk	Pedro Sampaio	1
+gospel	Gabriel Brito	1
+pagode-antigo	Raca Negra	1
+pagode	Turma do Pagode	1
+rap	Matue	1
+rap	Racionais MCs	1
+rock-br	Skank	1
+rock-int	Guns N Roses	1
+romantica	Celine Dion	1
+sertanejo-universitario	Simone Mendes	1
+country	Morgan Wallen	2
+eletronica	David Guetta	2
+flashback	Abba	2
+flashback	Bee Gees	2
+flashback	Boney M	2
+gospel	DJ PV	2
+internacional	Bruno Mars	2
+internacional	Dua Lipa	2
+internacional	Ed Sheeran	2
+mpb	Gal Costa	2
+mpb	Raul Seixas	2
+rap	Sidoka	2
+rap	Baco Exu do Blues	2
+rock-br	Jota Quest	2
+rock-int	Metallica	2
+rock-int	U2	2
+rock-int	AC DC	2
+sertanejo-modao	Milionario e Jose Rico	2
+sertanejo-modao	Zeze Di Camargo e Luciano	2
+sertanejo-universitario	Ze Neto e Cristiano	2
+axe	Banda Eva	3
+flashback	Michael Jackson	3
+flashback	Madonna	3
+flashback	Modern Talking	3
+flashback	C.C. Catch	3
+flashback	Donna Summer	3
+freestyle	Johnny O	3
+freestyle	Noel	3
+freestyle	Cynthia	3
+funk	MC Kevin O Chris	3
+gospel	Anderson Freire	3
+infantil	Bob Zoom	3
+pagode-antigo	Os Travessos	3
+pagode-antigo	Katinguele	3
+pagode	Thiaguinho	3
+pagode	Pericles	3
+rap	Projota	3
+rap	Tribo da Periferia	3
+rap	Djonga	3
+reggae	Maneva	3
+rock-int	Nirvana	3
+rock-int	Journey	3
+romantica	Whitney Houston	3
+sertanejo-modao	Chitaozinho e Xororo	3
+sertanejo-modao	Leandro e Leonardo	3
+sertanejo-modao	Joao Mineiro e Marciano	3
+axe	Terra Samba	4
+axe	Chiclete Com Banana	4
+brega	Calcinha Preta	4
+country	Chris Stapleton	4
+country	Dolly Parton	4
+country	Garth Brooks	4
+eletronica	Rooftime	4
+flashback	Fancy	4
+forro	Falamansa	4
+freestyle	TKA	4
+funk-antigo	MC Marcinho	4
+gospel	Aline Barros	4
+gospel	Thalles Roberto	4
+gospel	Fernanda Brum	4
+infantil	Palavra Cantada	4
+infantil	Xuxa	4
+mpb	Ivan Lins	4
+pagode-antigo	Art Popular	4
+piseiro	Ze Vaqueiro	4
+reggae	Tribo de Jah	4
+rock-br	Capital Inicial	4
+rock-int	The Cranberries	4
+rock-int	Eagles	4
+rock-int	Led Zeppelin	4
+romantica	Lionel Richie	4
+romantica	Richard Marx	4
+romantica	Bryan Adams	4
+romantica	Enrique Iglesias	4
+sertanejo-modao	Gian e Giovani	4
+sertanejo-raiz	Jackson do Pandeiro	4
+sertanejo-universitario	Marilia Mendonca	4
+sertanejo-universitario	Diego e Victor Hugo	4
+sertanejo-universitario	Murilo Huff	4
+arrocha	Leo Santana	5
+axe	Araketu	5
+axe	Daniela Mercury	5
+axe	E o Tchan	5
+axe	Harmonia do	5
+country	Zach Bryan	5
+country	John Denver	5
+country	Shania Twain	5
+country	Zac Brown Band	5
+country	Blake Shelton	5
+eletronica	Tiesto	5
+flashback	Earth Wind and Fire	5
+flashback	Bad Boys Blue	5
+flashback	Sandra	5
+flashback	KC and the Sunshine Band	5
+forro	Wesley Safadao	5
+freestyle	Expose	5
+freestyle	Lisa Lisa and Cult Jam	5
+freestyle	Gloria Estefan	5
+freestyle	Lime	5
+funk-antigo	Claudinho e Buchecha	5
+funknejo	Ze Felipe	5
+gospel	Isadora Pompeo	5
+gospel	Fernandinho	5
+gospel	Diante do Trono	5
+gospel	Damares	5
+gospel	Midian Lima	5
+mpb	Maria Bethania	5
+mpb	Alceu Valenca	5
+mpb	Belchior	5
+pagode-antigo	Soweto	5
+pagode	Sorriso Maroto	5
+pagode	Grupo Pixote	5
+piseiro	Natanzinho Lima	5
+piseiro	Baroes da Pisadinha	5
+piseiro	Nattan	5
+piseiro	Mari Fernandez	5
+rap	Filipe Ret	5
+rap	Oruam	5
+reggae	Ponto de Equilibrio	5
+reggae	Chimarruts	5
+rock-br	Legiao Urbana	5
+rock-br	Charlie Brown Jr	5
+rock-br	Plebe Rude	5
+rock-int	Survivor	5
+rock-int	The Police	5
+rock-int	Sting	5
+rock-int	Bruce Springsteen	5
+rock-int	Tom Petty	5
+rock-int	Dire Straits	5
+samba	Zeca Pagodinho	5
+sertanejo-modao	Trio Parada Dura	5
+sertanejo-modao	Matogrosso e Mathias	5
+sertanejo-modao	Teodoro e Sampaio	5
+sertanejo-universitario	Maiara e Maraisa	5
+axe	Asa de Aguia	6
+brega	Magnificos	6
+country	Kenny Rogers	6
+country	Lady A	6
+country	George Strait	6
+country	Carrie Underwood	6
+eletronica	Avicii	6
+flashback	2 Unlimited	6
+flashback	Vengaboys	6
+flashback	Kool and The Gang	6
+flashback	Silent Circle	6
+flashback	Pet Shop Boys	6
+flashback	Blondie	6
+freestyle	Judy Torres	6
+freestyle	Company B	6
+freestyle	Will to Power	6
+freestyle	Information Society	6
+funk-antigo	MC Leozinho	6
+funk-antigo	MC Koringa	6
+funk	Dennis DJ	6
+gospel	Gabriela Rocha	6
+gospel	Cassiane	6
+gospel	PG	6
+gospel	Nani Azevedo	6
+gospel	Ministerio M3	6
+gospel	Eyshila	6
+gospel	Bruna Karla	6
+mpb	Tim Maia	6
+mpb	Roberto Carlos	6
+mpb	Pixinguinha	6
+mpb	Geraldo Vandre	6
+mpb	Barao Vermelho	6
+pagode-antigo	Os Morenos	6
+pagode-antigo	Negritude Jr	6
+pagode	Grupo Revelacao	6
+piseiro	Leo Foguete	6
+piseiro	Vitor Fernandes	6
+piseiro	Ze Felipe	6
+pop-br	Marina Sena	6
+rap	Major RD	6
+rap	Derek	6
+rap	TOKIODK	6
+rap	MC Poze do Rodo	6
+rap	Chefin	6
+rap	Sabotage	6
+reggae	Maskavo Roots	6
+reggaeton	Daddy Yankee	6
+rock-br	Barao Vermelho	6
+rock-br	Natiruts	6
+rock-int	Eurythmics	6
+rock-int	Lynyrd Skynyrd	6
+rock-int	Boston	6
+rock-int	Whitesnake	6
+romantica	Take That	6
+romantica	Toni Braxton	6
+samba	Fundo de Quintal	6
+sertanejo-modao	Chrystian e Ralf	6
+sertanejo-modao	Joao Paulo e Daniel	6
+sertanejo-modao	Chico Rey e Parana	6
+sertanejo-modao	Rionegro e Solimoes	6
+sertanejo-raiz	Tonico e Tinoco	6
+sertanejo-raiz	Tiao Carreiro e Pardinho	6
+sertanejo-raiz	Renato Teixeira	6
+sertanejo-raiz	Luiz Gonzaga	6
+sertanejo-raiz	Sergio Reis	6
+sertanejo-universitario	Ana Castela	6
+sertanejo-universitario	Luan Santana	6
+sertanejo-universitario	Israel e Rodolffo	6
+sertanejo-universitario	Clayton e Romario	6
+sertanejo-universitario	Lauana Prado	6
+trapnejo	Luan Pereira	6
+arrocha	Luan Estilizado	7
+arrocha	Tayrone	7
+axe	Netinho	7
+axe	Babado Novo	7
+axe	Ivete Sangalo	7
+axe	Banda Mel	7
+axe	Cheiro de amor	7
+axe	Companhia do	7
+axe	Gang do	7
+axe	Banda Beijo	7
+brega	Cavalo de Pau	7
+country	Sam Hunt	7
+country	Rascal Flatts	7
+country	Jason Aldean	7
+country	Miranda Lambert	7
+country	Willie Nelson	7
+country	Jelly Roll	7
+eletronica	Malifoo	7
+flashback	Ace of Base	7
+flashback	Cyndi Lauper	7
+flashback	Depeche Mode	7
+flashback	Wham	7
+flashback	DJ BoBo	7
+flashback	Lian Ross	7
+flashback	Sister Sledge	7
+flashback	Ottawan	7
+flashback	Chic	7
+flashback	Duran Duran	7
+flashback	Culture Beat	7
+forro	Dominguinhos	7
+forro	Frank Aguiar	7
+freestyle	Debbie Deb	7
+freestyle	Lisette Melendez	7
+freestyle	Lil Suzy	7
+freestyle	Connie	7
+freestyle	Taylor Dayne	7
+freestyle	Rockell	7
+freestyle	Joyce Sims	7
+freestyle	George Lamond	7
+freestyle	Sa-Fire	7
+freestyle	Trinere	7
+freestyle	Seduction	7
+freestyle	Coro	7
+freestyle	Jocelyn Enriquez	7
+funk-antigo	Tati Quebra Barraco	7
+funk-antigo	Valesca Popozuda	7
+funk-antigo	Latino	7
+funk-antigo	SD Boys	7
+funk	DJ Japa NK	7
+funk	MC Livinho	7
+funk	MC IG	7
+gospel	Kemuel	7
+gospel	Heloisa Rosa	7
+gospel	Ton Carfi	7
+gospel	Mara Lima	7
+gospel	Elaine de Jesus	7
+gospel	Rosa de Saron	7
+gospel	Gabriel Guedes	7
+gospel	Nivea Soares	7
+internacional	Taylor Swift	7
+internacional	Harry Styles	7
+internacional	The Weeknd	7
+internacional	Coldplay	7
+internacional	Justin Bieber	7
+internacional	Maroon 5	7
+mpb	Djavan	7
+mpb	Paulo Vanzolini	7
+pagode-antigo	Grupo Raca	7
+pagode-antigo	Grupo Revelacao	7
+pagode-antigo	Belo	7
+pagode-antigo	Revelacao	7
+piseiro	Joao Gomes	7
+pop-br	Pedro Sampaio	7
+pop-br	Duda Beat	7
+pop-br	Jao	7
+pop-br	Anitta	7
+rap	Salve Malak	7
+rap	Sant	7
+reggae	Gilberto Gil	7
+reggae	Planta e Raiz	7
+reggae	Edson Gomes	7
+rock-br	Titas	7
+rock-br	Paralamas do Sucesso	7
+rock-br	Los Hermanos	7
+rock-br	Pitty	7
+rock-br	Ira!	7
+rock-br	CPM 22	7
+rock-br	Os Paralamas do Sucesso	7
+rock-br	Detonautas	7
+rock-br	Cidade Negra	7
+rock-int	Bon Jovi	7
+rock-int	ACDC	7
+romantica	Commodores	7
+samba	Beth Carvalho	7
+samba	Alcione	7
+samba	Martinho da Vila	7
+samba	Jorge Aragao	7
+samba	Clara Nunes	7
+sertanejo-modao	Roberta Miranda	7
+sertanejo-modao	Bruno e Marrone	7
+sertanejo-raiz	Adoniran Barbosa	7
+sertanejo-universitario	Felipe e Rodrigo	7
+sertanejo-universitario	Danilo e Davi	7
+sertanejo-universitario	Gustavo Mioto	7
+tecnobrega	Banda Uo	7
+tecnobrega	Companhia do Calypso	7
+tecnobrega	Gang do Eletro	7
+axe	Timbalada	8
+axe	Ceceu Muniz	8
+axe	Axe Blond	8
+axe	Raca Pura	8
+brega	Flavio Jose	8
+brega	Garota Safada	8
+country	Zach Bryan e Kacey Musgraves	8
+country	Shaboozey	8
+country	Billy Ray Cyrus	8
+country	Florida Georgia Line	8
+country	Thomas Rhett	8
+country	Waylon Jennings	8
+eletronica	Marshmello	8
+eletronica	Alan Walker	8
+eletronica	Creek	8
+eletronica	Breno Miranda	8
+flashback	Corona	8
+flashback	Snap	8
+flashback	La Bouche	8
+flashback	Eurythmics	8
+flashback	Gala	8
+flashback	Village People	8
+flashback	Rick Astley	8
+flashback	a-ha	8
+flashback	Culture Club	8
+flashback	Baltimora	8
+flashback	Technotronic	8
+flashback	Black Box	8
+flashback	The Weather Girls	8
+flashback	MC Hammer	8
+flashback	George Michael	8
+flashback	Snap!	8
+flashback	Erasure	8
+flashback	Scatman John	8
+flashback	Ice MC	8
+flashback	ATC	8
+flashback	2 Brothers On The 4th Floor	8
+flashback	Tears For Fears	8
+flashback	Patty Ryan	8
+flashback	Grant Miller	8
+flashback	Mike Mareen	8
+flashback	Gazebo	8
+flashback	Sabrina	8
+flashback	Tavares	8
+flashback	Gibson Brothers	8
+flashback	Evelyn Champagne King	8
+flashback	The Pointer Sisters	8
+flashback	Billy Idol	8
+flashback	Bonnie Tyler	8
+flashback	Kim Wilde	8
+flashback	Bananarama	8
+flashback	New Order	8
+flashback	Spandau Ballet	8
+flashback	Dr. Alban	8
+flashback	Real McCoy	8
+forro	Wesley Safadao e Rey Vaqueiro	8
+forro	Avioes do Forro	8
+forro	Elba Ramalho	8
+forro	Trio Nordestino	8
+forro	Mastruz com Leite	8
+forro	Limao com Mel	8
+forro	Genival Lacerda	8
+forro	Cavaleiros do Forro	8
+forro	Rai Saia Rodada	8
+freestyle	Shannon	8
+freestyle	Stacey Q	8
+freestyle	Martika	8
+freestyle	Nice and Wild	8
+freestyle	Miami Sound Machine	8
+freestyle	Corina	8
+freestyle	Nice & Wild	8
+freestyle	Pajama Party	8
+freestyle	Alisha	8
+funk-antigo	Os Hawaianos	8
+funk-antigo	MC Sapao	8
+funk-antigo	Gaiola das Popozudas	8
+funk-antigo	Perlla	8
+funk-antigo	Furacao 2000	8
+funk-antigo	MC Serginho	8
+funk-antigo	Mr Catra	8
+funk-antigo	Mc Colibri	8
+funk-antigo	Mc Biju	8
+funk	Ludmilla	8
+funk	Veigh	8
+funk	MC Ryan SP	8
+funk	Anitta	8
+funk	MC Fioti	8
+funk	Mc Meno K	8
+funk	Mc Poze do Rodo	8
+funk	MC Lele JP	8
+funk	MC Vine7	8
+funk	MC Joaozinho VT	8
+funk	DJ Oreia	8
+funk	MC Negao Original	8
+funknejo	Rick Rastro	8
+gospel	Maria Marcal	8
+gospel	Isaias Saad	8
+gospel	Julliany Souza	8
+gospel	Sarah Farias	8
+gospel	Fhop Music	8
+gospel	Kailane Frauches	8
+gospel	Delino Marcal	8
+gospel	Casa Worship	8
+gospel	Luciano Camargo	8
+gospel	Shirley Carvalhaes	8
+gospel	Kemilly Santos	8
+gospel	Samuel Messias	8
+gospel	Luma Elpidio	8
+gospel	Arianne	8
+gospel	Keila Junia	8
+internacional	Sabrina Carpenter	8
+internacional	Olivia Dean	8
+internacional	Benson Boone	8
+internacional	Elton John e Dua Lipa	8
+internacional	Gracie Abrams	8
+internacional	Teddy Swims	8
+internacional	Shaboozey	8
+internacional	Cyndi Lauper	8
+internacional	Rosa Linn	8
+internacional	Roxette	8
+internacional	Abba	8
+internacional	Adele	8
+internacional	Sam Smith	8
+mpb	Jorge Ben Jor	8
+mpb	Sidney Magal	8
+mpb	Chico Buarque	8
+mpb	Marisa Monte	8
+mpb	Roupa Nova	8
+mpb	14 Bis	8
+mpb	Gilberto Gil	8
+pagode-antigo	Karametade	8
+pagode-antigo	Molejo	8
+pagode-antigo	Bokaloka	8
+pagode-antigo	Alexandre Pires	8
+pagode-antigo	Vava	8
+pagode	Grupo Menos e Mais e Simone Mendes	8
+pagode	Mumuzinho	8
+pagode	Grupo Menos e Mais e Nattan	8
+pagode	Yan	8
+pagode	Gloria Groove	8
+pagode	Vitinho	8
+pagode	Grupo Di Proposito	8
+piseiro	Jonas Esticado	8
+piseiro	Brisa Star	8
+piseiro	Xand Aviao	8
+piseiro	Israel e Rodolffo	8
+pop-br	Luiza Sonza	8
+pop-br	Iza	8
+rap	Xama	8
+rap	L7NNON	8
+rap	Emicida	8
+rap	Ludmilla	8
+rap	WIU	8
+rap	Flora Matos	8
+rap	Teto	8
+rap	Mahmundi	8
+rap	L7NNON Papatinho	8
+rap	MC Hariel	8
+reggae	Leoes de Israel	8
+reggaeton	Nicky Jam	8
+reggaeton	Karol G	8
+reggaeton	Maluma	8
+rock-br	Ultraje a Rigor	8
+rock-br	Mamonas Assassinas	8
+rock-br	Cassia Eller	8
+rock-br	Lulu Santos	8
+rock-br	O Rappa	8
+rock-br	LS Jack	8
+rock-br	Engenheiros Do Hawaii	8
+rock-br	Nenhum De Nos	8
+rock-int	Linkin Park	8
+rock-int	Aerosmith	8
+rock-int	Scorpions	8
+rock-int	The Beatles	8
+rock-int	Pink Floyd	8
+rock-int	Bonnie Tyler	8
+romantica	Mariah Carey	8
+romantica	Rod Stewart	8
+samba	Arlindo Cruz	8
+samba	Nelson Cavaquinho	8
+sertanejo-modao	Almir Sater	8
+sertanejo-modao	Rick e Renner	8
+sertanejo-modao	Victor e Leo	8
+sertanejo-modao	Daniel	8
+sertanejo-modao	Cleiton e Camargo	8
+sertanejo-modao	Alan e Alladin	8
+sertanejo-modao	Gino e Geno	8
+sertanejo-modao	Cezar e Paulinho	8
+sertanejo-raiz	Pena Branca e Xavantinho	8
+sertanejo-raiz	Inezita Barroso	8
+sertanejo-raiz	Jose Fortuna	8
+sertanejo-raiz	Almir Sater	8
+sertanejo-universitario	Panda	8
+sertanejo-universitario	Zeze di Camargo	8
+sertanejo-universitario	Michel Telo	8
+sertanejo-universitario	Joao Bosco e Vinicius	8
+sertanejo-universitario	Maria Cecilia e Rodolfo	8
+sertanejo-universitario	Hugo e Guilherme	8
+tecnobrega	Gaby Amarantos	8
+tecnobrega	Felipe Cordeiro	8
+tecnobrega	Jaloo	8
+arrocha	Giannini Alencar e Simone e Simaria	8
+arrocha	Giannini Alencar	8
+arrocha	Rogerio Vilela	8
+arrocha	Edy Lemond	8
+arrocha	Ze Felipe	8
+arrocha	Vitor Ferraz	8
+arrocha	Aldair Playboy	8
+axe	Ivete Sangalo e Saulo	8
+axe	Companhia do Pagode	8
+axe	Harmonia do Samba	8
+axe	Tchakabum	8
+axe	Margareth Menezes	8
+axe	Ivete Sangalo, Saulo Fernandes	8
+axe	PsiricO	8
+axe	ExplosaoTchakabum	8
+axe	Olodum	8
+axe	As Meninas	8
+axe	Gil	8
+axe	Axe Bahia	8
+axe	Ricardo Chaves	8
+axe	Kaoma	8
+axe	Carrapicho	8
+axe	Banda Reflexu's	8
+axe	Kassia	8
+axe	Luiz Caldas	8
+axe	Jammil	8
+brega	Forro Saborear	8
+brega	Xeiro Verdinho	8
+brega	Ze Ricardo e Thiago	8
+brega	Manu Bahtidao	8
+brega	Menos e Mais e Ferrugem	8
+brega	Menos e Mais	8
+brega	Rai Saia Rodada	8
+brega	Manu Bahtidao e Tierry	8
+brega	Saia Rodada	8
+country	Dasha	8
+country	Taylor Swift	8
+country	Darius Rucker	8
+country	Thomas Rhett e Jon Pardi	8
+country	Bebe Rexha e Florida Georgia Line	8
+country	Randy Travis	8
+country	George Jones	8
+country	Johnny Paycheck	8
+country	Lil Nas X e Billy Ray Cyrus	8
+country	Beyonce	8
+country	Ella Langley e Riley Green	8
+country	Teddy Swims	8
+eletronica	Alok Bruno Martini Zeeba	8
+eletronica	Alok Zeeba IRO	8
+eletronica	Meduza	8
+eletronica	David Guetta e Sia	8
+eletronica	David Guetta e Bebe Rexha	8
+eletronica	Calvin Harris	8
+eletronica	Calvin Harris e Rihanna	8
+eletronica	Clean Bandit e Jess Glynne	8
+eletronica	Marshmello e Anne-Marie	8
+eletronica	Martin Garrix	8
+eletronica	Martin Garrix e Bebe Rexha	8
+eletronica	The Chainsmokers	8
+eletronica	Swedish House Mafia	8
+eletronica	DJ Snake e Lil Jon	8
+eletronica	Major Lazer	8
+eletronica	Marshmello e Bastille	8
+eletronica	Alok e Kylie Minogue	8
+eletronica	Alok e Gryffin e Julia Church	8
+eletronica	Alok e Alan Fitzpatrick	8
+eletronica	Alok e Frey e Innerverse	8
+eletronica	Alok e Ely Oaks	8
+eletronica	David Guetta e Morten	8
+eletronica	J Balvin e Pedro Sampaio	8
+eletronica	DJ Lucas Beat e Pedro Paulo e Alex	8
+eletronica	DJ Kevin e Rionegro e Solimoes	8
+eletronica	DJ Kevin e Fiduma e Jeca	8
+eletronica	Malu e Bruno e Marrone	8
+eletronica	Jota Quest e Matheus Bala	8
+eletronica	Lenine e Alok	8
+eletronica	Alok e Whindersson Nunes e Rapadura	8
+eletronica	Meduza Goodboys	8
+eletronica	Meduza Becky Hill Goodboys	8
+eletronica	Alok e Matheus e Kauan	8
+eletronica	Don't Be Shy Tiesto Karol G	8
+eletronica	Katy Perry	8
+eletronica	Alok e Vanessa da Mata	8
+eletronica	Alok e Melim	8
+eletronica	Lady Gaga	8
+eletronica	Bebe Rexha Tove Lo Kylie Minogue	8
+eletronica	Dubdogz	8
+eletronica	Billie Eilish	8
+eletronica	KVSH Bruno Be	8
+eletronica	Don't Let it go Rooftime	8
+eletronica	Rionegro E Solimoes	8
+eletronica	Tiesto Charli XCX	8
+eletronica	Grupo TalaGaco	8
+eletronica	Malifoo Magi	8
+eletronica	Malu	8
+eletronica	Lucas Henrique & Guilherme	8
+eletronica	Cat Dealers GoldFish	8
+eletronica	Fiduma e Jeca	8
+eletronica	Pedro Paulo e Alex	8
+eletronica	Jota Quest	8
+eletronica	DJ Kevin	8
+eletronica	It's All About Rooftime	8
+eletronica	Dubdogz Reezer	8
+eletronica	Gabriel Elias Double MZK	8
+eletronica	Banda Musical San Francisco	8
+eletronica	Dubdogz Rooftime	8
+eletronica	Triou	8
+eletronica	Um44k	8
+eletronica	Vintage Culture	8
+eletronica	PASSO BEM SOLTO – Slowed ATLXS	8
+eletronica	JØRD SPECT3R	8
+eletronica	Dubdogz Cat Dealers	8
+eletronica	Beto Silva	8
+eletronica	Wuki	8
+eletronica	VYOLO DJ Paiva Cris Fagundes	8
+eletronica	Bruno Martini Clara Valverde	8
+eletronica	Breno Miranda Vitin	8
+eletronica	JØRD	8
+eletronica	Ownboss	8
+eletronica	Gabi Saraceni	8
+eletronica	Evokings	8
+eletronica	Ownboss SPECT3R	8
+eletronica	PWLSE	8
+flashback	Haddaway	8
+flashback	Dr Alban	8
+flashback	Whigfield	8
+flashback	Los Del Rio	8
+flashback	Gloria Gaynor	8
+flashback	C and C Music Factory	8
+flashback	Lipps Inc	8
+flashback	Playahitty	8
+flashback	Alphaville	8
+flashback	Technotronic feat. Felly	8
+flashback	C C Music Factory ft. Freedom Williams	8
+flashback	Queen	8
+flashback	Cher	8
+flashback	Robin S	8
+flashback	20 Fingers (Feat.) Roula	8
+flashback	Suzanne Vega	8
+flashback	2 Eivissa	8
+flashback	Everything But The Girl	8
+flashback	Jan Wayne	8
+flashback	CeCe Peniston	8
+flashback	It's My Life Dr. Alban	8
+flashback	Captain Hollywood Project	8
+flashback	Let's Go Dancing Anti Funky	8
+flashback	Billy More	8
+flashback	Don't You Want Me Felix	8
+flashback	The Outhere Brothers	8
+flashback	Ini Kamoze	8
+flashback	Tom Tom Club	8
+flashback	Alexia	8
+flashback	Miranda	8
+flashback	El Simbolo	8
+flashback	Deee Lite	8
+flashback	Belinda Carlisle	8
+flashback	Michael Sembello	8
+flashback	Turn Around (Hey What's Wrong With You) Phats & Small	8
+flashback	Lady (Hear Me Tonight) Modjo	8
+flashback	Ultra Nate	8
+flashback	What's Up Dj Miko	8
+flashback	Never Gonna Give You Up Rick Astley	8
+flashback	L'Amour Toujours Gigi D'Agostino	8
+flashback	Alice Deejay	8
+flashback	La Cubanita	8
+flashback	The Bad Yard Club ft. Crystal Waters	8
+flashback	Black Legend	8
+flashback	22 DJ Paul	8
+flashback	Fun Factory	8
+flashback	Charly Lownoise & Mental Theo	8
+flashback	That's The Way (I Like It) KC & The Sunshine Band	8
+flashback	KC & The Sunshine Band	8
+flashback	I Will Survive	8
+flashback	It's Raining Men The Weather Girls	8
+flashback	Marvin Gaye	8
+flashback	Earth, Wind & Fire	8
+flashback	Diana Ross	8
+flashback	The Buggles	8
+flashback	Dead Or Alive	8
+flashback	Soft Cell	8
+flashback	You're The One That I Want Grease	8
+flashback	Somebody's Watching Me Rockwell	8
+flashback	U Can't Touch This MC Hammer	8
+flashback	I'm Too Sexy Right Said Fred	8
+flashback	Shania Twain	8
+flashback	Hide U Kosheen	8
+flashback	Funkytown	8
+flashback	Gypsy Woman (She's Homeless) Crystal Waters	8
+flashback	Livin' Joy	8
+flashback	Ryan Paris	8
+flashback	The Trammps	8
+flashback	Thelma Houston	8
+flashback	Anita Ward	8
+flashback	Amii Stewart	8
+flashback	Falco	8
+flashback	Nena	8
+flashback	Kajagoogoo	8
+flashback	Crystal Waters	8
+flashback	Mr. President	8
+flashback	Eiffel 65	8
+flashback	Vanilla Ice	8
+flashback	Aqua	8
+flashback	Urban Cookie Collective	8
+flashback	Capella	8
+flashback	Maxx	8
+flashback	Twenty 4 Seven	8
+flashback	Masterboy	8
+flashback	Whitney Houston	8
+forro	Eric Land e Tarcisio do Acordeon	8
+forro	Rastape	8
+forro	Mestrinho	8
+forro	Solange Almeida	8
+forro	Banda Falamansa	8
+forro	Calcinha Preta	8
+freestyle	Real Life	8
+freestyle	Sincerely Yours	8
+freestyle	Natural Selection	8
+freestyle	Soave	8
+freestyle	Jaya	8
+freestyle	Nocera	8
+freestyle	Collage	8
+freestyle	Tamara	8
+freestyle	Nolan Thomas	8
+freestyle	Hanson and Davis	8
+freestyle	Nayobe	8
+freestyle	Nyasia	8
+freestyle	Angelina	8
+funk-antigo	Cidinho e Doca	8
+funk-antigo	MC Bob Rum	8
+funk-antigo	MC Creu	8
+funk-antigo	Copacabana Beat	8
+funk-antigo	MC Bola de Fogo	8
+funk-antigo	De Falla	8
+funk-antigo	MC Beth	8
+funk-antigo	Anitta	8
+funk-antigo	MC Fioti	8
+funk-antigo	MC Kevinho	8
+funk-antigo	MC Anjo	8
+funk-antigo	Malha	8
+funk-antigo	Popozuda Rock'n'RollDe Falla	8
+funk-antigo	MC Bola de fogo e as Foguentas	8
+funk-antigo	MC Naldinho e MC Beth	8
+funk-antigo	MC Andinho	8
+funk-antigo	MC Pele	8
+funk-antigo	Claudinho e Bochecha	8
+funk-antigo	Mc Buiu	8
+funk-antigo	MC Dentinho	8
+funk-antigo	Jonathan Costa	8
+funk-antigo	Os Cacadores	8
+funk-antigo	Mc Tigrao	8
+funk-antigo	MC Cidinho e Doca	8
+funk-antigo	MC Bella	8
+funk-antigo	Amilcka e Chocolate	8
+funk-antigo	MR. Catra	8
+funk-antigo	Agora Eu Sou SolteiraValesca Popozuda	8
+funk-antigo	Os Magrinhos e MC Buiu	8
+funk-antigo	Deise Tigrona	8
+funk-antigo	Sinistro e Miao	8
+funk-antigo	Quer boleteMC Colibri	8
+funk-antigo	Mc Primo	8
+funk-antigo	Coiote e Rapozao	8
+funk-antigo	Marquinhos e Dollores	8
+funk-antigo	Os Ousados	8
+funk-antigo	Danda e Tafarel	8
+funk-antigo	MC Galo	8
+funk-antigo	Me Leva	8
+funk-antigo	Jack e Chocolate	8
+funk-antigo	Mc Marcio e Goro	8
+funk-antigo	MC Nenem	8
+funk-antigo	Os Havaianos	8
+funk-antigo	MC Beyonce	8
+funk-antigo	Mc Batata	8
+funk-antigo	Vanessinha Pikachu	8
+funk-antigo	Priscila Nocetti	8
+funk-antigo	Mc Junior E Mc Leonardo	8
+funk-antigo	Magalhaes	8
+funk-antigo	MC Xande e Cabeca	8
+funk-antigo	Mc Biruleibe	8
+funk-antigo	MC Bola	8
+funk-antigo	Guilherme Jardim	8
+funk-antigo	Ailton e Binho	8
+funk-antigo	William e Duda	8
+funk	DJ Japa NK MC Meno K MC Ryan SP	8
+funk	DJ Oreia MC Lele JP MC Meno K MC Ryan SP	8
+funk	DJ Gu MC Vine7 MC Tuto	8
+funk	MC Jacare MC Lele JP MC Negao Original	8
+funk	DJ Japa NK MC Meno K	8
+funk	Pedro Sampaio MC Meno K Melody	8
+funk	Anitta Pedro Sampaio Dennis DJ	8
+funk	Luisa Sonza Davi Kneip MC Frog	8
+funk	MC Menor HR MC Menor SG	8
+funk	Hitmaker e Anitta	8
+funk	WIU	8
+funk	Dad Boladinha	8
+funk	MC Paiva e Kotim	8
+funk	MC Braz	8
+funk	Dj Sv	8
+funk	Dj Luan Gomes	8
+funk	Treyce	8
+funk	Dj JZ	8
+funk	Kaio Viana	8
+funk	Biu do Piseiro MC Menor MT	8
+funk	Lara Silva DJ Guuga	8
+funk	Mc Meno K Mc Rodrigo Do CN Dj Caio Vieira	8
+funk	Luisa Sonza	8
+funk	MC Pedrinho	8
+funk	MC Jacare	8
+funk	Dj Topo	8
+funk	GOLADA NO JACK – TOPO SESSIONS VOL. 4 Dj Topo Mc Rodrigo Do CN	8
+funk	Tilia Mc Rodrigo Do CN MC GW DJ Zigao	8
+funk	L7NNON	8
+funk	Dj Gm Dj WN Love Funk MC Daniel MC Paulin da Capital MC Ryan SP MC Piedro	8
+funk	Carol Biazin Felipe Amorim	8
+funk	Lexa	8
+funk	Nilo Mc Paiva ZS DJ Di Marques FamousKyo	8
+funk	MC MENOR HR MC MENOR SG DJ Escobar	8
+funk	KEW Dj LK da Escocia	8
+funk	Boladin 211 Dejinha MC Rick	8
+funk	DJ Marcus Vinicius Mc Gabzin	8
+funk	MC Brinquedo MC Tuto MC Laranjinha MC Cebezinho Dj Oreia	8
+funk	Teto	8
+funk	Maolee Vulgo FK Felipe Ret	8
+funk	DJ KN DE VILA VELHA Mc 2G Do SF MC Jacare Mc Marcelo da Cj TDK Rec	8
+funk	Dj Matt Reid	8
+funk	DJ Zigao	8
+funk	“O Amor Nao Paga as Conta” feat DJ Oreia , MC Ryan SP, MC Meno K, MC Negao Original, MC Tuto MC Lele JP	8
+funk	Edy Lemond	8
+funk	Belo	8
+funk	Leo Santana	8
+funk	MC Jacare MC Lele JP Mc Negao Original DJ Japa NK	8
+funk	Cuida do Pet feat Willian, Iguinho CT, Du'l (Oldilla, Alladin) Mc Negao Original Aaron Modesto	8
+funk	Mc Don Juan	8
+funk	Gloria Groove	8
+funk	Alef Donk J. Eskine	8
+funk	Me Postou No Daily – Festa do Big G FEAT Dj Davi DogDog MC GP MC Lele JP	8
+funk	Mc Gabzin Maori Dj Sv	8
+funk	MC Kevin O Chris KOC	8
+funk	MC Ws da Leste	8
+funk	Os Hawaianos	8
+funk	DJ Duarte	8
+funk	Kayblack Murilo E LT No Beat	8
+funk	MC Willian	8
+funk	Tropa do Bruxo	8
+funk	Petter Ferraz Menor Nico	8
+funk	Oruam	8
+funk	Naldo Benny	8
+funk	DJ Gu	8
+funk	MC Rebecca Dj Will 22	8
+funk	DJ Oreia MC Lele JP MC Meno K e MC Ryan SP	8
+funk	MC Tuto	8
+funknejo	DJ Ari SL Hugo e Guilherme	8
+funknejo	DJ Lucas Beat e Joao Bosco e Vinicius	8
+funknejo	Malu e DJ Lucas Beat	8
+funknejo	Gusttavo Lima Bruno e Denner	8
+funknejo	DJ Ryder e Leo e Raphael	8
+funknejo	Ze Felipe e MC Rodrigo do CN	8
+funknejo	Dennis DJ e Israel e Rodolffo	8
+funknejo	Greg e Gont e Clayton e Romario	8
+funknejo	DJ LC da Roca e Ze Felipe	8
+funknejo	DJ Wall e Wesley Safadao	8
+funknejo	Rick e Nogueira e DJ Lucas Beat	8
+funknejo	DJ Lucas Beat e Eduardo Costa	8
+funknejo	MC Daniel e Grelo	8
+funknejo	Ze Felipe e MC Daniel	8
+funknejo	Simone Mendes e DJ Lucas Beat	8
+funknejo	Hugo e Guilherme	8
+funknejo	Joao Bosco e Vinicius	8
+funknejo	Malu	8
+funknejo	Gusttavo Lima	8
+funknejo	DJ Ryder Leo e Raphael	8
+funknejo	Eric Land e MC Livinho	8
+funknejo	CountryBeat Felix	8
+funknejo	Clayton e Romario	8
+funknejo	US agroboy Gleydson Rodrigues Jirayauai	8
+funknejo	Luan Pereira MC Ryan SP AgroPlay MC PH	8
+gospel	Luanna Dourado e Aurelina Dourado	8
+gospel	Davi Sacer	8
+gospel	Aurelina Dourado	8
+gospel	Get Worship	8
+gospel	Vitor Santana	8
+gospel	Estamos de Pe – Ao Vivo Marcus Salles	8
+gospel	Theo Rubia	8
+gospel	Samuel Miranda	8
+gospel	Morada	8
+gospel	Gerson Rufino	8
+gospel	Patricia Romania	8
+gospel	Dj Matheus Lazaretti	8
+gospel	Andre e Felipe	8
+gospel	Paulo Neto	8
+gospel	Padre Zeca	8
+gospel	Babi Garcia	8
+gospel	Marcela Tais	8
+gospel	Preto No Branco e Cesar Menotti e Fabiano	8
+gospel	Elaine Martins	8
+gospel	Jairinho	8
+gospel	Toque no Altar	8
+infantil	Luccas Toon	8
+infantil	Patati Patata	8
+infantil	Turma do Balao Magico	8
+internacional	Alex Warren	8
+internacional	Billie Eilish	8
+internacional	Miley Cyrus	8
+internacional	Rema e Selena Gomez	8
+internacional	Tate McRae	8
+internacional	Bruno Mars e Rose	8
+internacional	KPop Demon Hunters	8
+internacional	Doechii	8
+internacional	Tyla	8
+internacional	Hozier	8
+internacional	BTS	8
+internacional	Gusttavo Lima e Luis Fonsi	8
+internacional	George Michael	8
+internacional	Selena Gomez	8
+internacional	A-ha	8
+internacional	The Police	8
+internacional	Tame Impala	8
+internacional	Foreigner	8
+internacional	Daft Punk	8
+internacional	Elton John e Britney Spears	8
+internacional	Post Malone	8
+internacional	Lewis Capaldi	8
+internacional	The Goo Goo Dolls	8
+internacional	Jason Mraz	8
+internacional	Ellie Goulding	8
+internacional	Wonderwall – Remastered Oasis	8
+internacional	Tina Turner	8
+internacional	U2	8
+internacional	AUDREY NUNA KPop Demon Hunters Cast EJAE HUNTR/X REI AMI	8
+internacional	Everybody's Changing Keane	8
+internacional	Shawn Mendes	8
+internacional	Camila Cabello	8
+internacional	Doja Cat	8
+internacional	Bruce Hornsby	8
+internacional	Chappell Roan	8
+internacional	Lady Gaga	8
+internacional	Wiz Khalifa	8
+mpb	Elis Regina e Tom Jobim	8
+mpb	Tom Jobim	8
+mpb	Antonio Carlos e Jocafi	8
+mpb	Toquinho	8
+mpb	Nenhum de Nos	8
+mpb	Nando Reis	8
+mpb	Milton Nascimento	8
+pagode-antigo	Kiloucura	8
+pagode-antigo	Jeito Moleque	8
+pagode-antigo	Cravo e Canella	8
+pagode-antigo	Grupo da Melhor Qualidade	8
+pagode-antigo	Grupo Casa Nossa	8
+pagode-antigo	Negritude Junior	8
+pagode-antigo	SNS	8
+pagode-antigo	Os Mulekes	8
+pagode-antigo	Grupo Desejos	8
+pagode-antigo	Royce do Cavaco	8
+pagode-antigo	Nao Tem Porque... Grupo E Demais	8
+pagode-antigo	Grupo Pirraca	8
+pagode-antigo	Juventude S/A	8
+pagode-antigo	Bala Bombom e Chocolate	8
+pagode-antigo	Grupo Sensacao	8
+pagode-antigo	Pique Novo	8
+pagode-antigo	Grupo Molejo	8
+pagode-antigo	Grupo Gamacao	8
+pagode-antigo	Refla	8
+pagode-antigo	Gustavo Lins	8
+pagode-antigo	Ronaldo e os Barcellos	8
+pagode-antigo	Grupo Pixote	8
+pagode	Grupo Chocolate e Turma do Pagode	8
+pagode	Henrique Casttro e Grupo Menos e Mais	8
+pagode	Grupo Menos e Mais e Matheus Fernandes	8
+pagode	Thiaguinho e Billy SP	8
+pagode	Suel e Grupo Menos e Mais	8
+pagode	Turma do Pagode e Grupo Menos e Mais	8
+pagode	Diogo Nogueira	8
+pagode	Inseguranca – Ao Vivo Grupo Pixote	8
+pagode	Atitude 67	8
+pagode	Ludmilla	8
+pagode	Alexandre Pires	8
+pagode	Dilsinho e Jorge e Mateus	8
+pagode	Os Travessos	8
+pagode	Instinto – Ao Vivo Gamadinho	8
+pagode	Exaltasamba	8
+pagode	Leo Santana	8
+pagode	Grupo Katinguele	8
+pagode	Sorriso Maroto e Jorge e Mateus	8
+pagode	Gloria Groove e Grupo Menos e Mais	8
+pagode	Pendencias – Ao Vivo Grupo Kamisa 10	8
+piseiro	Eric Land e Natanzinho Lima	8
+piseiro	Natanzinho Lima Mari Fernandez Grelo	8
+piseiro	Nattan Wesley Safadao Ze Vaqueiro	8
+piseiro	Mari Fernandez e Marcynho Sensacao	8
+piseiro	Grelo e Henrique e Juliano	8
+piseiro	Tarcisio do Acordeon	8
+piseiro	Baroes da Pisadinha e Maiara e Maraisa	8
+piseiro	Ze Felipe e Marcynho Sensacao	8
+piseiro	Matheus Fernandes	8
+piseiro	Alanzim Coreano	8
+piseiro	Kaique e Felipe e Luan Pereira	8
+piseiro	Fernando e Sorocaba e Tarcisio do Acordeon	8
+piseiro	Biu do Piseiro e MC Menor MT	8
+piseiro	Douglas e Vinicius e MC Bruninho	8
+piseiro	Vitinho Imperador	8
+piseiro	Dilsinho	8
+piseiro	Avine Vinny	8
+piseiro	Fogo Na Saia	8
+piseiro	Thullio Milionario	8
+piseiro	Bruno & Barretto	8
+piseiro	BIN Felipe Amorim Malibu Studios Vitao	8
+piseiro	Esquema Preferido – Feat. Tarciso do Acordeon DJ Ivis	8
+piseiro	Mari Fernandez Marcynho Sensacao	8
+piseiro	Eric Land e Tarcisio do Acordeon	8
+piseiro	Figurinha – Part. MC Bruninho Douglas e Vinicius	8
+piseiro	Kaique e Felipe Luan Pereira	8
+piseiro	Henrique e Juliano	8
+piseiro	Maiara e Maraisa	8
+piseiro	Banda Encantus	8
+piseiro	Japinha Conde	8
+piseiro	Ze Vaqueiro e Matheus e Kauan	8
+piseiro	Joao Bosco e Gabriel	8
+piseiro	Priscila Senna	8
+piseiro	Manim Vaqueiro Talita Mel	8
+piseiro	Luisa Sonza	8
+piseiro	Manu Bahtidao	8
+piseiro	Felipe Amorim	8
+piseiro	Guilherme e Benuto	8
+piseiro	Thiago Freitas	8
+piseiro	DJ Guuga DJ Ivis	8
+piseiro	Ana Castela	8
+piseiro	Vitor Kley	8
+piseiro	Iguinho e Lulinha Os Baroes da Pisadinha	8
+piseiro	Kevi Jonny	8
+piseiro	Malla 100 Alca	8
+piseiro	Pablo	8
+pop-br	Luiza Sonza e Demi Lovato	8
+pop-br	Silva	8
+rap	Ludmilla Delacruz Gaab	8
+rap	Matue Teto WIU	8
+rap	Tribo da Periferia Hungria Hip Hop	8
+rap	MC Caverinha Kayblack	8
+rap	Hungria Hip Hop WIU	8
+rap	MV Bill e Jota Quest	8
+rap	Oriente	8
+rap	Criolo	8
+rap	Xama DJ Gustah	8
+rap	Rashid	8
+rap	Marcelo Falcao	8
+rap	Iza	8
+rap	Lagum Emicida	8
+rap	Mc Caverinha Kayblack Wall Hein	8
+rap	Ana Castela	8
+rap	Onze:20 Gaab	8
+rap	PK	8
+rap	Igor Galdino Pedro Lotto Vulgo FK	8
+rap	Negra Li MC Liro	8
+rap	WIU Teto	8
+rap	Matue Rael Dada Yute	8
+rap	Jota Quest	8
+rap	Belo	8
+rap	Pedro Qualy WIU	8
+rap	Oriente Alexandre Carlo	8
+rap	Matue MC Ryan SP	8
+rap	Delacruz Lukinhas JOK3R	8
+rap	Gaab	8
+rap	Vitao JUPTR	8
+rap	DJ Gustah Andressinha	8
+rap	A Culpa E Sua – De Conveniencia Em Conveniencia Paulo Pires MC Jacare E A Best	8
+rap	Ferrugem	8
+rap	MC Cabelinho	8
+rap	Tz da Coronel	8
+rap	Alexandre Carlo	8
+rap	MC Hariel Maneva Dj Murillo e LT no Beat	8
+rap	L7NNON Ajaxx HHR	8
+rap	Pezao Gu$t	8
+rap	Jack Harlow	8
+rap	Kayblack Wall Hein Yokame	8
+rap	IGOR	8
+rap	L7NNON Skinny Beats LeodoKick	8
+rap	Xama Take A Daytrip	8
+rap	Cynthia Luz	8
+rap	Luccas Carlos	8
+rap	Feyjao Marcelo D2	8
+rap	Don L	8
+rap	Budah Tibery	8
+rap	E A Best Los Brasileros Grego	8
+rap	Karol Conka RDD	8
+rap	L7NNON Ajaxx Igor Galdino HHR	8
+rap	Xama Vulgo FK Chefin	8
+rap	Budah Delacruz Tibery	8
+rap	Cinzeiro Cheio – rap Grego E A Best	8
+rap	Budah Lourena	8
+rap	L7NNON Veigh Nagalli	8
+rap	Gaab MC Hariel	8
+rap	Kayblack Wall Hein	8
+rap	Kayblack	8
+rap	Luccas Carlos Bvga Beatz	8
+rap	Luthuly	8
+rap	Nalah	8
+rap	Rincon Sapiencia 808 Luke	8
+rap	L7NNON Skinny Beats Thurts	8
+rap	Thiago Servo	8
+rap	Versos no Beat – Fases Pele Milflows KT Gomez Isa Guerra Preto e Branco Mc Maha Julia Ramos	8
+rap	Celo1st	8
+rap	Grego E A Best	8
+rap	Ike Lukinhas PK	8
+rap	Baco Exu do Blues e Tim Bernardes	8
+reggae	UB40	8
+reggae	Jah Live	8
+reggae	Dada Yute	8
+reggaeton	Luis Fonsi e Daddy Yankee	8
+reggaeton	Don Omar e Lucenzo	8
+reggaeton	Lucenzo	8
+reggaeton	Shakira e Maluma	8
+reggaeton	Shakira e Alejandro Sanz	8
+reggaeton	Karol G e Shakira	8
+reggaeton	Karol G e Peso Pluma	8
+reggaeton	Peso Pluma Gabito Ballesteros Junior H	8
+reggaeton	Xavi	8
+reggaeton	Bad Bunny e Grupo Frontera	8
+reggaeton	Bad Bunny	8
+reggaeton	FloyyMenor e Cris MJ	8
+reggaeton	Tommy Richman	8
+reggaeton	Dua Lipa	8
+reggaeton	Sabrina Carpenter	8
+reggaeton	Selena Gomez e Rauw Alejandro	8
+reggaeton	Maluma e Carin Leon	8
+reggaeton	Grupo Firme	8
+reggaeton	Romeo Santos	8
+reggaeton	Aitana e Lola Indigo	8
+reggaeton	Manuel Turizo	8
+reggaeton	Zzoilo e Aitana	8
+reggaeton	Emilia e Tini	8
+reggaeton	Camilo	8
+reggaeton	Yandel	8
+rock-br	Cazuza	8
+rock-br	Raimundos	8
+rock-br	RPM	8
+rock-br	Pato Fu	8
+rock-br	Blitz	8
+rock-br	Inimigos do Rei	8
+rock-br	NXZero	8
+rock-br	Renato Russo	8
+rock-br	Natiruts ft. Edu Ribeiro	8
+rock-br	Capital Inicial e Kiko Zambianchi	8
+rock-br	Capital Inicial ft. Lenine	8
+rock-br	Capital Inicial feat. Lenine	8
+rock-br	Detonautas Roque Clube	8
+rock-br	Engenheiros do Hawai	8
+rock-br	Ira e Paralamas	8
+rock-br	Ira! ft Samuel Rosa	8
+rock-br	Biquini Cavadao	8
+rock-br	Kid Abelha	8
+rock-br	Tihuana	8
+rock-int	Europe	8
+rock-int	3 Doors Down	8
+rock-int	Nickelback	8
+rock-int	Green Day	8
+rock-int	Evanescence	8
+rock-int	Red Hot Chili Peppers	8
+rock-int	Queen e David Bowie	8
+rock-int	Eurythmics e Aretha Franklin	8
+romantica	George Benson	8
+romantica	Michael Bolton	8
+romantica	Righteous Brothers	8
+romantica	Roxette	8
+romantica	Berlin	8
+romantica	Bangles	8
+romantica	Stevie Wonder	8
+romantica	Chicago	8
+romantica	Bee Gees	8
+romantica	Extreme	8
+romantica	Mr Big	8
+romantica	Celine Dion e R Kelly	8
+romantica	Bryan Adams e Barbra Streisand	8
+samba	Clareou	8
+samba	Novos Baianos	8
+sertanejo-modao	Sergio Reis	8
+sertanejo-modao	Leo Canhoto e Robertinho	8
+sertanejo-modao	Edson e Hudson	8
+sertanejo-modao	Cesar Menotti e Fabiano	8
+sertanejo-modao	Guilherme e Santiago	8
+sertanejo-modao	Ataide e Alexandre	8
+sertanejo-modao	Di Paullo e Paulino	8
+sertanejo-modao	Fagner e Roberta Miranda	8
+sertanejo-modao	Zeze Di Camamrgo e Luciano	8
+sertanejo-modao	Guilherme & Santiago	8
+sertanejo-modao	Milionario e Jose	8
+sertanejo-modao	Leonardo	8
+sertanejo-raiz	Angelino de Oliveira	8
+sertanejo-raiz	Torres da Terra	8
+sertanejo-raiz	Rolando Boldrin	8
+sertanejo-raiz	Irmas Galvao	8
+sertanejo-raiz	Goiano e Paranaense	8
+sertanejo-raiz	Xangai	8
+sertanejo-raiz	Elomar Figueira Melo	8
+sertanejo-raiz	Adoniran Barbosa e Elis Regina	8
+sertanejo-raiz	Luiz Gonzaga e Humberto Teixeira	8
+sertanejo-universitario	Mariana Fagundes e Jeninho	8
+sertanejo-universitario	Joao Gustavo e Murilo e Grelo	8
+sertanejo-universitario	Eduardo Costa	8
+sertanejo-universitario	Matheus e Kauan e Ana Castela	8
+sertanejo-universitario	AgroPlay e Ana Castela	8
+sertanejo-universitario	Clayton e Romario e Ze Neto e Cristiano	8
+sertanejo-universitario	Edy Britto e Samuel	8
+sertanejo-universitario	Netto Brito	8
+sertanejo-universitario	Ze Neto e Cristiano e Marilia Mendonca	8
+sertanejo-universitario	Luan Pereira	8
+sertanejo-universitario	Henrique e Diego	8
+sertanejo-universitario	Pedro Paulo e Matheus	8
+sertanejo-universitario	Marilia Mendonca e Maiara e Maraisa	8
+sertanejo-universitario	Hugo e Guilherme e Marilia Mendonca	8
+sertanejo-universitario	Simone Mendes e Jorge e Mateus	8
+sertanejo-universitario	Felipe Araujo	8
+sertanejo-universitario	Felipe Amorim	8
+sertanejo-universitario	Juan Marcus e Vinicius	8
+sertanejo-universitario	Loubet e Mauricio e Henrique e Juliano	8
+sertanejo-universitario	Israel e Rodolffo e Henrique e Juliano	8
+sertanejo-universitario	Jeninho	8
+sertanejo-universitario	Matheus e Kauan	8
+sertanejo-universitario	Clayton e Romario e Ze Felipe	8
+sertanejo-universitario	Jorge e Mateus e Lauana Prado	8
+sertanejo-universitario	Junior e Cezar	8
+sertanejo-universitario	Di Paullo e Paulino	8
+sertanejo-universitario	Jorge e Mateus e Henrique e Juliano	8
+sertanejo-universitario	Traia Veia	8
+sertanejo-universitario	Diego e Arnaldo e Ze Neto e Cristiano	8
+sertanejo-universitario	Bruno e Marrone	8
+sertanejo-universitario	Fred e Fabricio	8
+sertanejo-universitario	Hugo e Guilherme e Wesley Safadao	8
+sertanejo-universitario	Marcos e Belutti	8
+sertanejo-universitario	Guilherme e Benuto e Luan Santana	8
+sertanejo-universitario	Guilherme e Benuto e Simone Mendes	8
+sertanejo-universitario	Ana Castela e Hugo e Guilherme	8
+sertanejo-universitario	Panda e Icaro e Gilmar	8
+sertanejo-universitario	Israel e Rodolffo e Ana Castela	8
+sertanejo-universitario	Brenno e Matheus	8
+sertanejo-universitario	Guilherme e Benuto	8
+sertanejo-universitario	Guilherme e Benuto e Hugo e Guilherme	8
+sertanejo-universitario	Xand Aviao e Henrique e Juliano	8
+sertanejo-universitario	Hugo e Guilherme e Maiara e Maraisa	8
+tecnobrega	Cro	8
+tecnobrega	Anitta	8
+tecnobrega	Felipe Cordeiro e Manoel Cordeiro	8
+tecnobrega	Aperto e Felipe Cordeiro	8
+trapnejo	CountryBeat e Felix	8
+trapnejo	Bruno e Barretto e CountryBeat	8
+trapnejo	US Agroboy e Gleydson Rodrigues e Jiraya Uai	8
+trapnejo	Pineapple StormTV Xama Ana Castela	8
+trapnejo	Veigh e Supernova Ent	8
+trapnejo	CountryBeat	8
+trapnejo	CountryBeat e Brenno Reis e Marco Viola	8
+trapnejo	Debora Santos e Luan Pereira	8
+trapnejo	MC Caverinha e Kayblack	8
+trapnejo	Luiz Souza e MC Tato	8
