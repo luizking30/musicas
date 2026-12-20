@@ -19,36 +19,29 @@ for %%G in (sertanejo-universitario sertanejo-modao sertanejo-raiz pagode pagode
     ) else (
         if not exist "videos\%%G" mkdir "videos\%%G"
         for /f "usebackq tokens=1* delims=|" %%A in ("listas_norm\videos-%%G.txt") do (
-            set "ART=%%B"
-            if defined ART set "ART=!ART:~1!"
-            if not defined ART set "ART=_Outros"
-            if not exist "videos\%%G\!ART!" mkdir "videos\%%G\!ART!"
             echo.
             echo === [VIDEO %%G] %%A-%%B
-            if exist "videos\%%G\!ART!\%%A-%%B.*" (
+            if exist "videos\%%G\%%A-%%B.*" (
                 echo   ja existe, pulando
             ) else (
-                set DLARGS=-S "res:720,vcodec:h264,acodec:m4a" --merge-output-format mp4 --postprocessor-args "-c:v copy -c:a aac" --remote-components ejs:github --no-playlist --no-overwrites --ignore-errors --retries 3 -o "videos\%%G\!ART!\%%A-%%B.%%(ext)s" "ytsearch1:%%A-%%B"
+                set DLARGS=-S "res:720,vcodec:h264,acodec:m4a" --merge-output-format mp4 --postprocessor-args "-c:v copy -c:a aac" --remote-components ejs:github --no-playlist --no-overwrites --ignore-errors --retries 3 -o "videos\%%G\%%A-%%B.%%(ext)s" "ytsearch1:%%A-%%B"
                 call _dl.bat
             )
         )
     )
 )
 
-rem Lancamentos 2026 em video: videos\<genero>\00-Lancamentos-2026\<artista>\
+rem Lancamentos 2026 em video: videos\<genero>\00-Lancamentos-2026\ (arquivos soltos)
 for %%G in (sertanejo-universitario forro piseiro funk funknejo pagode gospel internacional pop-br reggaeton arrocha eletronica) do (
     if exist "listas\lanc-2026-%%G.txt" (
+        if not exist "videos\%%G\00-Lancamentos-2026" mkdir "videos\%%G\00-Lancamentos-2026"
         for /f "usebackq tokens=1* delims=|" %%A in ("listas_norm\lanc-2026-%%G.txt") do (
-            set "ART=%%B"
-            if defined ART set "ART=!ART:~1!"
-            if not defined ART set "ART=_Outros"
-            if not exist "videos\%%G\00-Lancamentos-2026\!ART!" mkdir "videos\%%G\00-Lancamentos-2026\!ART!"
             echo.
             echo === [VIDEO LANC %%G] %%A-%%B
-            if exist "videos\%%G\00-Lancamentos-2026\!ART!\%%A-%%B.*" (
+            if exist "videos\%%G\00-Lancamentos-2026\%%A-%%B.*" (
                 echo   ja existe, pulando
             ) else (
-                set DLARGS=-S "res:720,vcodec:h264,acodec:m4a" --merge-output-format mp4 --postprocessor-args "-c:v copy -c:a aac" --remote-components ejs:github --no-playlist --no-overwrites --ignore-errors --retries 3 -o "videos\%%G\00-Lancamentos-2026\!ART!\%%A-%%B.%%(ext)s" "ytsearch1:%%A-%%B"
+                set DLARGS=-S "res:720,vcodec:h264,acodec:m4a" --merge-output-format mp4 --postprocessor-args "-c:v copy -c:a aac" --remote-components ejs:github --no-playlist --no-overwrites --ignore-errors --retries 3 -o "videos\%%G\00-Lancamentos-2026\%%A-%%B.%%(ext)s" "ytsearch1:%%A-%%B"
                 call _dl.bat
             )
         )
